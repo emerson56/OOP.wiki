@@ -1,4 +1,4 @@
-There are different approaches to building software. For the purpose of what I've been talking to my mentee, I'll say: 2 fundamentals ways of coding the software. 
+There are different approaches to building software. For the purpose of what I've been talking to my colleague, I'll say: 2 fundamentals ways of coding the software. 
 1. Procedural
 Procedural programming thinks to see building software the same way you would build a cake. You think more so sequentially what are the things needed and what actions you take one after the other. You think in terms of functions and what those functions do. 
 Procedural works best for small projects. But for big projects and working in group, it's difficult to think in terms of functions. It's difficult for people to wrap their minds around the software or for programmers joining the effort on the project. 
